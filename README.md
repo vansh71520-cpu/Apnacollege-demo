@@ -1,4 +1,4 @@
 # Apnacollege-demo
 My first git-hub
 <br>
-Author- Vansh kumar
+Author- Vansh (Apna college)
